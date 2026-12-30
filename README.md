@@ -1,6 +1,6 @@
 # Image Compression and Facial Recognition with SVD
 
-Two uses of the singular value decomposition (SVD), written in Python with NumPy:
+Compression is intelligence, and we see two applications of this with Singular Value Decompesition:
 
 - **Image compression:** a colour photo reduced to **20% of its original storage** with 5.7% error.
 - **Facial recognition:** 200 unseen photos of 40 people identified with **93% accuracy**, using only 20 numbers per face.
